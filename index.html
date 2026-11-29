@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Agente de Produtos</title>
+  <link href="https://cdn.jsdelivr.net/npm/@n8n/chat/dist/style.css" rel="stylesheet">
+  <style>html,body{height:100%;margin:0;font-family:sans-serif}#chat{height:100%}</style>
+</head>
+<body>
+  <div id="chat"></div>
+  <script type="module">
+    import { createChat } from 'https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js';
+    createChat({
+      webhookUrl: 'https://bootcampaiforall.app.n8n.cloud/webhook/60f1e3cb-1ef4-4269-83a4-91a70fdcc6d2/chat',
+      target: '#chat',
+      mode: 'fullscreen',
+      defaultLanguage: 'en',
+      initialMessages: ['Olá! Posso buscar, cadastrar, atualizar ou excluir produtos. Como posso ajudar?'],
+      i18n: { en: { title: 'Agente de Produtos', subtitle: '', footer: '', getStarted: 'Nova conversa', inputPlaceholder: 'Digite sua mensagem...', closeButtonTooltip: 'Fechar' } }
+    });
+  </script>
+</body>
+</html>
