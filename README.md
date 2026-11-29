@@ -15,7 +15,7 @@
 
 ## Sobre o projeto
 
-Este projeto mostra como construir um **agente de IA com ferramentas (tool-calling)** no [n8n](https://n8n.io) para operar um CRUD real em um banco PostgreSQL (Supabase), apenas por conversa.
+Este projeto mostra como construir um **agente de IA com ferramentas no [n8n](https://n8n.io) para operar um CRUD real em um banco PostgreSQL (Supabase), apenas por conversa.
 
 O usuário escreve algo como:
 
@@ -159,6 +159,4 @@ create table public.produtos (
 
 `n8n` · `AI Agent` · `Tool calling` · `Window Buffer Memory` · `Supabase` · `PostgreSQL` · `OpenAI` · `@n8n/chat`
 
-## Autora
-
-**Adrielli Rodrigues**: [github.com/adriellirodrigues](https://github.com/adriellirodrigues)
+ 
